@@ -3,6 +3,7 @@ The Infection Monkey project supports many popular OSes (but we can always do mo
 The Monkey itself (the agent) has been tested to run on the following operating systems (on x64 architecture)
 
 **Linux:**
+Compatibility depends on GLIBC version(2.14+). By default these distributions are supported:
 * Centos 7+
 * Debian 7+
 * Kali 2019+
