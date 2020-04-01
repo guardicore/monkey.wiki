@@ -19,7 +19,7 @@ Compatibility depends on GLIBC version(2.14+)**\***. By default these distributi
 **Windows:**
 * Windows 2012+
 * Windows 2012_R2+
-* Windows 7/Server 2008_R2 if [KB2999226](https://www.microsoft.com/en-us/download/details.aspx?id=49093) is installed.
+* Windows 7/Server 2008_R2 if [KB2999226](https://support.microsoft.com/en-us/help/2999226/update-for-universal-c-runtime-in-windows) is installed.
 
 # Island support
 
