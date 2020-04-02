@@ -14,7 +14,7 @@ Compatibility depends on GLIBC version(2.14+)**\***. By default these distributi
 * Oracle 7+
 * Rhel 7+
 * Suse 12+
-* Ubuntu 16+
+* Ubuntu 14+
 
 **Windows:**
 * Windows 2012+
