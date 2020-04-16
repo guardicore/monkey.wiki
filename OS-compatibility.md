@@ -4,7 +4,7 @@ The Infection Monkey project supports many popular OSes (but we can always do mo
 
 The Monkey itself (the agent) has been tested to run on the following operating systems (on x64 architecture)
 
-# Monkey support
+## Monkey support
 
 **Linux:**
 Compatibility depends on GLIBC version(2.14+)**\***. By default these distributions are supported:
@@ -22,10 +22,10 @@ Compatibility depends on GLIBC version(2.14+)**\***. By default these distributi
 * Windows 7/Server 2008_R2 if [KB2999226](https://support.microsoft.com/en-us/help/2999226/update-for-universal-c-runtime-in-windows) is installed.
 * Windows vista/Server 2008 should also work if the same update is installed, but this wasn't tested.
 
-# Island support
+## Island support
 
 **The Monkey Island (control server)** runs out of the box on 
-* Ubuntu 16.04
+
 * Ubuntu 18.04
 * Debian 9
 * Windows Server 2012
@@ -34,7 +34,7 @@ Compatibility depends on GLIBC version(2.14+)**\***. By default these distributi
 
 We provide a dockerfile from our [website](http://infectionmonkey.com/) that lets the Monkey Island run inside a container.
 
-# Old machine bootloader
+## Old machine bootloader
 
 Some **Older machines** still get a partial compatibility as in they get exploited and reported, but monkey can't run on them. So instead of monkey, old machine bootloader(small c program) is ran, which reports some minor info like network interface configuration, GLIBC version, OS and so on. 
 **Old machine bootloader** also has a GLIBC 2.14+ requirement for linux, because bootloader is included into pyinstaller bootloader which uses python3.7, which in turn requires GLIBC 2.14+. If you think partial support for older machines is important, don't hesitate to open a new issue about it. 
